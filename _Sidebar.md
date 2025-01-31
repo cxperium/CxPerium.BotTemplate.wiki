@@ -10,7 +10,7 @@
 6. [ChatGPT Configuration](06.ChatGPT-Configuration)
 7. [Other Configuration Settings](07.Other-Configuration-Settings)
 8. [Localization Settings](08.Localization-Settings)
-9. [Messaging]
+9. Messaging
    - [9.1. Messaging](09.-Messaging)
    - [9.2. Messaging](09.1.Messaging)
 10. [WhatsApp Flows](10.WhatsApp-Flows)
@@ -27,7 +27,7 @@
 6. [ChatGPT Konfigurasyonu](tr-06.ChatGPT-Konfigurasyonu)
 7. [Diğer Konfigurasyon Ayarları](tr-07.Diğer-Konfigurasyon-Ayarları)
 8. [Yerelleştirme Ayarları](tr-08.Yerelleştirme-Ayarları)
-9. [Mesajlaşma]
+9. Mesajlaşma
    - [9.1. Mesajlaşma](tr-09.Mesajlaşma)
    - [9.2. Mesajlaşma](tr-09.1.Mesajlaşma)
 10. [WhatsApp Flows](tr-10.WhatsApp-Flows)
