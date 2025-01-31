@@ -34,6 +34,3 @@
 11. [CxPerium Modülleri](tr-11.CxPerium-Modülleri)
 12. [Bot Yapılandırma Dosyası (appsettings.json)](tr-Bot-Yapılandırma-Dosyası-(appsettings.json))
 13. [Meta Katalog Oluşturma](tr-Meta-Katalog-Oluşturma)
-
----
-
