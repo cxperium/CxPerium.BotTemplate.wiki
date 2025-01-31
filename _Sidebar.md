@@ -1,5 +1,6 @@
  📌 Menu
 
+
  🇬🇧 English
 1. [Installation and Configuration](01.Installation-and-Configuration)
 2. [Assistant Project Template](02.Assistant-Project-Template)
@@ -18,17 +19,17 @@
 ---
 
  🇹🇷 Turkish
-1. [Kurulum & Konfigurasyon](tr-01.-Kurulum-&-Konfigurasyon)
-2. [Assistant Proje Şablonu](tr-02.-Assistant-Proje-Şablonu)
-3. [Diyalog Oluşturma](tr-03.-Diyalog-Oluşturma)
-4. [CxPerium NLP Yapısı ve Konfigürasyonu](tr-04.-CxPerium-NLP-Yapısı-ve-Konfigürasyonu)
-5. [Google Dialogflow Konfigürasyonu](tr-05.-Google-Dialogflow-Konfigürasyonu)
-6. [ChatGPT Konfigurasyonu](tr-06.-ChatGPT-Konfigurasyonu)
-7. [Diğer Konfigurasyon Ayarları](tr-07.-Diğer-Konfigurasyon-Ayarları)
-8. [Yerelleştirme Ayarları](08.-Yerelleştirme-Ayarları)
+1. [Kurulum & Konfigurasyon](tr-01.Kurulum-&-Konfigurasyon)
+2. [Assistant Proje Şablonu](tr-02.Assistant-Proje-Şablonu)
+3. [Diyalog Oluşturma](tr-03.Diyalog-Oluşturma)
+4. [CxPerium NLP Yapısı ve Konfigürasyonu](tr-04.CxPerium-NLP-Yapısı-ve-Konfigürasyonu)
+5. [Google Dialogflow Konfigürasyonu](tr-05.Google-Dialogflow-Konfigürasyonu)
+6. [ChatGPT Konfigurasyonu](tr-06.ChatGPT-Konfigurasyonu)
+7. [Diğer Konfigurasyon Ayarları](tr-07.Diğer-Konfigurasyon-Ayarları)
+8. [Yerelleştirme Ayarları](tr-08.Yerelleştirme-Ayarları)
 9. [Mesajlaşma](mesajlaşma)
-   - [9.1. Mesajlaşma](tr-09.-Mesajlaşma)
-   - [9.2. Mesajlaşma](tr-09.1.-Mesajlaşma)
+   - [9.1. Mesajlaşma](tr-09.Mesajlaşma)
+   - [9.2. Mesajlaşma](tr-09.1.Mesajlaşma)
 10. [WhatsApp Flows](tr-10.WhatsApp-Flows)
 11. [CxPerium Modülleri](tr-11.CxPerium-Modülleri)
 12. [Bot Yapılandırma Dosyası (appsettings.json)](tr-Bot-Yapılandırma-Dosyası-(appsettings.json))
