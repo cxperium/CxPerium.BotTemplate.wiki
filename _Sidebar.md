@@ -2,9 +2,9 @@
 
 
 ## 🇬🇧 English
-1. [Installation and Configuration](#01.Installation-and-Configuration)
-2. [Assistant Project Template](#02.Assistant-Project-Template)
-3. [Creating a Dialog](#03.Creating-a-Dialog)
+1. [Installation and Configuration](01.Installation-and-Configuration)
+2. [Assistant Project Template](02.Assistant-Project-Template)
+3. [Creating a Dialog](03.Creating-a-Dialog)
 4. [CxPerium NLP Structure and Configuration](#04.CxPerium-NLP-Structure-and-Configuration)
 5. [Google Dialogflow Configuration](#05.Google-Dialogflow-Configuration)
 6. [ChatGPT Configuration](#06.ChatGPT-Configuration)
